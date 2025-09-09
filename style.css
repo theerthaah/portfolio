@@ -1,0 +1,124 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  background: #f4f4f9;
+  color:#333;
+}
+
+/* Header */
+ header {
+  background:rgb(238, 243, 144);
+  color: rgb(125, 95, 12);
+  text-align: center;
+  padding: 100px 20px;
+
+}
+
+
+.headerlinks{
+    width: 80%;
+    display: flex;
+    justify-content: end;
+    
+}
+
+
+.linkitem{
+    margin-left:  20%;
+    font-size: 20px;
+    text-decoration: none;
+    color: rgb(164, 90, 6);
+    font-weight: bolder;
+    text-shadow: 3px 3px 3px lightgrey;
+    transition: transform 500ms;
+ } 
+
+.linkitem:hover{
+    /* font-size: 40px; */
+    transform: scale(1.5)rotate(20deg); 
+}
+
+.profile-photo {
+  width: 250px;   
+  height: 250px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-bottom: 15px;
+} 
+
+ Section
+   section {
+  padding: 70px 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  color: rgb(156, 103, 28);
+  margin-bottom: 20px;
+} */
+
+ /* About Section (Card Model)  */
+.about-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.about-photo img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid lightseagreen;
+}
+
+ .about-text {
+  flex: 1;
+} */
+
+ .about-text h2 {
+  margin-top: 0;
+  color:rgb(156, 103, 28);
+}
+
+/* Skills */
+ #skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+#skills li {
+  background: rgb(238, 243, 144);
+  margin: 8px 0;
+  padding: 30px;
+  border-radius: 6px;
+} */ */
+
+
+ #contact p {
+  margin: 8px 0;
+}
+
+#contact a {
+ 
+color: rgb(156, 103, 28);
+  text-decoration: none;
+} */
+
+/* /Footer */
+
+
+ footer {
+  text-align: center;
+  padding: 15px;
+  background: #333;
+  color: white;
+}
